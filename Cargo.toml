@@ -1,0 +1,9 @@
+[package]
+name = "actix-min-api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.9.0"
+tokio = { version = "1.40", features = ["macros", "rt-multi-thread"] }
+dotenvy = "0.15"
